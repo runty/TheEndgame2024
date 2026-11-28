@@ -26,6 +26,16 @@ The earlier static 17 × 17 mm keycap proxy at PCB-bottom `Z=8…13` did not tes
 
 The [centreline side profile](../002%20CASE/NICE%20NANO%20WIRELESS/case-side-profile.png) overlays the revised section with the original case. Both have the same maximum Z; the original top slopes from roughly 6.6 mm at the front to 10.13 mm at the back. All quoted Z values use the PCB-bottom datum, not thickness measured normal to that sloping surface.
 
+## Clear acrylic CNC case, Rev A
+
+**Revise before ordering.** The battery pocket leaves a 0.22 mm wall beside each inner-thumb plate recess. A second wall between R1 and the controller pocket is 0.80 mm thick. Both fall below JLCCNC’s published 1.0 mm minimum for plastic. The proposed revision would join the adjacent pockets locally from the underside to preserve key and plate clearance. [JLCCNC design guidelines](https://jlccnc.com/help/article/cnc-machining-design-guideline)
+
+The [JLCCNC quote package](../002%20CASE/NICE%20NANO%20ACRYLIC%20CNC/Endgame_NiceNano_Acrylic_CNC_RevA_JLCCNC.zip) contains the case STEP and tapping drawing for the standard non-Cirque nice!nano. Specify clear, colorless cast PMMA, transparent polishing on the top and exposed outer edges, and six threaded holes per the PDF. Internal pockets may retain visible tool marks. A [reference STL](../002%20CASE/NICE%20NANO%20ACRYLIC%20CNC/Endgame_NiceNano_Acrylic_CNC_RevA.stl) is also available.
+
+Reuse the existing printed battery tray and nice!nano plates. The case keeps the 231 mm width, USB opening and repaired thumb edges. The axial resistor pockets have rounded ends and wider lead channels for milling. All six M3 × 0.5 screws thread directly into acrylic. For the four PCB screws, the drawing specifies at least 3.50 mm of usable thread. For the two countersunk tray screws, it specifies 2.80 mm. Check actual screw protrusion through the assembled stack before tightening, particularly if substituting screws. Seat the screws gently by hand.
+
+The exported STEP is a valid single solid. CAD checks cover the tray fit, mounting faces, and at least 1.00 mm of nominal cover above each pilot at its maximum specified cut depth. At the specified full thread depths, the pilots leave 0.95 mm of tool clearance at the PCB mounts and 1.30 mm at the tray mounts. Confirm short-runout tooling with the machinist. The USB plug and battery proxies have just 0.10 mm and 0.15 mm clearance respectively. The front switch tunnel has an underside lip that limits cutter access. Physical fit, acrylic thread durability and finish remain untested. [JLCCNC design guidelines](https://jlccnc.com/help/article/cnc-machining-design-guideline)
+
 ## Choc V2 switch plates
 
 Optional plates hold Choc V2 switches more securely in this case. They are the same design as the [original-case plates](choc-v1-v2.md#choc-v2-switch-plates), regenerated for this case and the 2 mm outward key shift. Files: [`001 PCB/PLATE CHOC V2/NICE NANO WIRELESS/`](../001%20PCB/PLATE%20CHOC%20V2/NICE%20NANO%20WIRELESS/) ([preview](../001%20PCB/PLATE%20CHOC%20V2/NICE%20NANO%20WIRELESS/plate_preview.png)). The plates made for the original case do not fit here.
