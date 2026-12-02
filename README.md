@@ -28,6 +28,18 @@ The nice!nano version is **4 mm wider than the original PCB**. Each key half mov
 
 ![nice!nano Choc V2 + Cirque PCB, top](001%20PCB/GERBER/NICE%20NANO%20CIRQUE/top-preview.png)
 
+## Snap-on travel bottom covers
+
+These lightweight covers clip onto the case ends to keep exposed hot-swap sockets and solder joints from catching on bag fabric. Choose the STL for your case.
+
+| Case | Printable STL | Estimated PETG |
+| --- | --- | --- |
+| Wired RP2040-Zero, original or Rev A aluminum | [RP2040-Zero cover](002%20CASE/TRAVEL%20BOTTOM%20COVERS/Endgame_Travel_Cover_RP2040_Zero.stl) | 29.2 g |
+| Standard nice!nano | [nice!nano cover](002%20CASE/TRAVEL%20BOTTOM%20COVERS/Endgame_Travel_Cover_NiceNano.stl) | 29.6 g |
+| nice!nano with Cirque touchpad | [Cirque cover](002%20CASE/TRAVEL%20BOTTOM%20COVERS/Endgame_Travel_Cover_NiceNano_Cirque.stl) | 31.6 g |
+
+Print smooth side down, clips up, in PETG at 0.20 mm layers with supports off. All three passed CAD clearance checks and sliced successfully. Physical clip fit still needs a first print. [Preview, bed dimensions and fitting instructions](002%20CASE/TRAVEL%20BOTTOM%20COVERS/README.md)
+
 ## RP2040-Zero Choc V2 downloads
 
 The original wired Endgame PCB with Choc V2 hot-swap support added (Choc V1 still fits). It keeps the original outline, mounting holes, controller position and 1.6 mm thickness, so it fits the original case.
